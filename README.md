@@ -16,7 +16,7 @@ The project evolved across two distinct hardware iterations:
 
 ```text
                                ``` ┌──(UART1 / 0xDA Protocol)──► [Left 350W BLDC Driver (dsPIC30F4011)]  ──► [Left Hub Motor]```
-```text
+```
 [Accelerometer] -> (ADC) -> [Master MCU] -> (UART1/2) -> [Left/Right Drivers] -> [Hub Motors]
 ```
                                ``` └──(UART2 / 0xDA Protocol)──► [Right 350W BLDC Driver (dsPIC30F4011)] ──► [Right Hub Motor]```
