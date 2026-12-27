@@ -15,9 +15,9 @@ The project evolved across two distinct hardware iterations:
 2. **Iteration 2 (2021–2022):** A consolidated **single-board Dual-Inverter PCB** integrating both 3-phase MOSFET bridges, optocoupler gate isolation, dual MCUs, and peripheral interfaces onto an aluminum scooter chassis.
 
 ```text
-                                ┌──(UART1 / 0xDA Protocol)──► [Left 350W BLDC Driver (dsPIC30F4011)]  ──► [Left Hub Motor]
+                               ``` ┌──(UART1 / 0xDA Protocol)──► [Left 350W BLDC Driver (dsPIC30F4011)]  ──► [Left Hub Motor]```
 [ADXL203 Accelerometer] ──(ADC)─┤ Central Master MCU (MM)
-                                └──(UART2 / 0xDA Protocol)──► [Right 350W BLDC Driver (dsPIC30F4011)] ──► [Right Hub Motor]
+                               ``` └──(UART2 / 0xDA Protocol)──► [Right 350W BLDC Driver (dsPIC30F4011)] ──► [Right Hub Motor]```
 ```
 
 🔧 1. Mechanical Design & Hub-Motor Retention Fixtures
@@ -74,7 +74,7 @@ Master Module (Firmware/Iteration1_Master_Module/)
 To safely evaluate motor startup, commutation waveforms, and dynamic wheel rotation without risking uncontrolled vehicle movement, two bench-test setups were used:
 1. Oscilloscope & Power-Stage Verification: Driven from a bench DC power supply at 27.4V DC (~3.85A no-load) while capturing 6-step trapezoidal phase waveforms and PWM switching edges on a UNI-T UTD2102CEX digital storage oscilloscope.
 2. Roller Dynamometer Simulation Rig: Mounted the dual-wheel scooter assembly onto a custom free-spinning dual-roller test bench (25.9V – 26.9V DC, 3.5A – 3.9A), allowing the wheels to accelerate under simulated road-contact friction while remaining stationary.
-(Drag and drop your oscilloscope_commutation.mp4 and roller_rig_test.mp4 files here in the GitHub editor to embed playable videos)
+(https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version2_2021/Media/VID-20210705-WA0013.mp4) (https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version2_2021/Media/VID-20210704-WA0004.mp4)
 
 ⚠️ Project Scope, Limitations & Engineering Takeaways
 
@@ -82,9 +82,3 @@ To maintain complete technical transparency, it is important to clarify the boun
 • Not a Finished Passenger Vehicle: While motor commutation, dual-UART communication, power-stage switching, and open-loop/commanded wheel rotation were successfully demonstrated on the bench and roller rig, full closed-loop gyroscope/accelerometer self-balancing with a human rider was never deployed.
 • Safety & Control Constraints: During early testing, abrupt torque responses ("uncontrolled shocks") and the absence of redundant safety interlocks posed significant physical hazards for a standing human operator. Recognizing these functional safety risks and the need for deeper control-theory maturity (e.g., LQR/PID state estimation and fault-tolerant fail-safes), the project was responsibly concluded at the bench-top R&D stage.
 • Key Engineering Takeaways: This project provided critical hands-on experience in 3-phase MOSFET inverter design, optocoupler gate isolation, hardware dead-time management, high-torque mechanical anti-rotation fixturing, oscilloscope-based power debugging, and functional safety risk assessment.
-
-
-> **Two-Wheeled Self-Balancing BLDC Hub Motor R&D Platform (dsPIC30F4011)** | *2014 – 2022*
-> * Designed and built two hardware iterations of a dual-350W BLDC motor control platform: an initial distributed 3-board system (**dsPIC30F4011** + **ADXL203** accelerometer) mounted on a machined PTFE chassis with welded steel Double-D torque-arm fixtures, and a consolidated 12-MOSFET dual-inverter PCB with optocoupler gate isolation (`OC1–OC15`).
-> * Developed bare-metal C firmware utilizing the dsPIC30F **MCPWM** peripheral (`10 kHz` complementary PWM with hardware dead-time and `OVDCON` switching), supporting 6-step Hall-sensored commutation, sensorless Back-EMF majority filtering, and a framed dual-UART command protocol (`0xDA` sync).
-> * Validated 3-phase commutation waveforms and wheel acceleration on a **UNI-T digital oscilloscope** and a custom dual-roller simulation bench (`27.4V DC`), concluding the R&D prototype prior to human-riding trials due to functional safety and torque-shock risk assessments.
