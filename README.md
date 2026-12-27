@@ -53,8 +53,7 @@ A redesigned, consolidated PCB integrating the entire system onto a single board
 
 | Integrated PCB (Top View — Power MOSFETs & Optocouplers) | Integrated PCB (Bottom View — Dual MCUs & Peripherals) | Integrated Altium Designer files (Schematic - PCB) |
 | :---: | :---: | :---: |
-| ![Integrated PCB Top](https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version2_2021/Hardware/Wheelchair-top.png) | ![Integrated PCB Bottom](https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version2_2021/Hardware/Wheelchair-Bottom.png) | [Driver.pdf](https://github.com/user-attachments/files/36883554/Driver.pdf)
- |
+| ![Integrated PCB Top](https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version2_2021/Hardware/Wheelchair-top.png) | ![Integrated PCB Bottom](https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version2_2021/Hardware/Wheelchair-Bottom.png) | https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version2_2021/Hardware/Driver.pdf |
 
 ---
 
