@@ -90,11 +90,13 @@ https://github.com/user-attachments/assets/c21b60c7-d6c3-4086-aa85-b3707b821a01
 ### Hall-Sensor Disconnection Fail-Safe Cut-Off Test
 
 https://github.com/user-attachments/assets/fca4b15f-23ae-4fe2-904f-f8e80e1aa0bc
+
 Demonstrating immediate motor power cut-off upon accidental disconnection of the Hall-effect rotor position sensor connector during live rotation on the roller rig.
 
 ### Voltage-Controlled Speed Ramp & Roller-Rig Load Test (25.9V–26.0V DC)
 
 https://github.com/user-attachments/assets/c899682f-6e2b-480c-b0c5-803edf564406
+
 Testing smooth wheel acceleration and current draw (2.94A – 3.63A) on a dual-roller simulation bench by varying the DC supply voltage without an external joystick.
 
 ---
