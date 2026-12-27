@@ -1,20 +1,3 @@
-Self-Balancing-BLDC-Platform-dsPIC30F/
-├── Hardware/
-│   ├── Iteration1_PTFE_Rig/
-│   │   ├── torque_arm_mount.jpg      # صفحات فولادی و بوش دوپخ (Double-D) جوش‌کاری‌شده
-│   │   ├── ptfe_vertical_mount.jpg   # اتصال صفحه فولادی روی پایه تفلون صنعتی
-│   │   ├── ptfe_chassis.jpg          # شاسی کامل تفلون با دو پایه عمودی روبه‌رو
-│   │   └── rig_motor_mounted.jpg     # مهار شفت توخالی موتور هاب BLDC بین دو پایه تفلون
-│   └── Iteration2_Integrated_PCB/
-│       ├── Integrated_PCB_Top.png    # رندر سه‌بعدی بُرد یکپارچه (نمای بالا - 12 ماسفت و ایزولاسیون)
-│       └── Integrated_PCB_Bottom.png # رندر سه‌بعدی بُرد یکپارچه (نمای پایین - کنترلرها و رابط‌ها)
-├── Firmware/
-│   ├── Iteration1_Master_Module/     # کدهای برد مرکزی (PIC30F4011.c, PIC30F4011.h, ADXL203.c, ADXL203.h, SMT16030.c, SMT16030.h, def.h)
-│   └── Iteration1_Motor_Controller/  # کدهای درایور موتور ۳۵۰ وات (BLDC350w.c, BLDC350w.h, PIC30F4011.c, PIC30F4011.h, def.h)
-├── Media/
-│   ├── oscilloscope_commutation.mp4  # ویدیوی تست روی اسیلوسکوپ UNI-T و منبع تغذیه 27.4V
-│   └── roller_rig_test.mp4           # ویدیوی تست حرکت چرخ روی سازه غلتکی شبیه‌ساز (26.8V)
-└── README.md                         # مستندات جامع فنی و مهندسی
 # Two-Wheeled Self-Balancing BLDC Hub Motor Platform (dsPIC30F4011)
 
 **Development Timeline:** 2014 (Iteration 1) – 2021/2022 (Iteration 2)  
