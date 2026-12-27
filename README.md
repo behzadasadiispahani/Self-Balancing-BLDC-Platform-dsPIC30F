@@ -74,7 +74,7 @@ Master Module (Firmware/Iteration1_Master_Module/)
 To safely evaluate motor startup, commutation waveforms, and dynamic wheel rotation without risking uncontrolled vehicle movement, two bench-test setups were used:
 1. Oscilloscope & Power-Stage Verification: Driven from a bench DC power supply at 27.4V DC (~3.85A no-load) while capturing 6-step trapezoidal phase waveforms and PWM switching edges on a UNI-T UTD2102CEX digital storage oscilloscope.
 2. Roller Dynamometer Simulation Rig: Mounted the dual-wheel scooter assembly onto a custom free-spinning dual-roller test bench (25.9V – 26.9V DC, 3.5A – 3.9A), allowing the wheels to accelerate under simulated road-contact friction while remaining stationary.
-![](https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version2_2021/Media/VID-20210705-WA0013.mp4) ![](https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version2_2021/Media/VID-20210704-WA0004.mp4)
+![Test1](https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version2_2021/Media/VID-20210705-WA0013.mp4) ![Test2](https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version2_2021/Media/VID-20210704-WA0004.mp4)
 
 ⚠️ Project Scope, Limitations & Engineering Takeaways
 
