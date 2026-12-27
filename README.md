@@ -45,15 +45,15 @@ High-torque BLDC hub motors generate significant reaction torque at the axle, re
 ### Iteration 2: Integrated Dual-Inverter Power & Control PCB (Version2_2021)
 
 A redesigned, consolidated PCB integrating the entire system onto a single board (full Altium Designer .SchDoc/.PcbDoc source files and `Driver.pdf` schematic are archived in Version2_2021/Hardware/):
-• Dual 3-Phase Power Stages: 12 N-channel power MOSFETs (IRFP3710, 100V / 57A; QL1–QL6 for Left Motor, QR1–QR6 for Right Motor) protected by a 30A main blade fuse (F30A).
-• Galvanic Gate Isolation & Bootstrap Drive: 15 high-speed gate-drive optocouplers (TLP-250) paired with fast Schottky bootstrap diodes (10MQ100N) to isolate the low-voltage logic domain from high-current inverter switching transients.
-• Hall-Effect Current Sensing & Back-EMF Comparators: Dual ACS712-30A (UCL, UCR) Hall-effect current sensors for real-time phase/bus over-current fault detection (LeftMotorOverCurrent / RightMotorOverCurrent), alongside dual LM339D (OPL, OPR) quad comparators for sensorless Back-EMF zero-crossing detection.
-• Multi-Rail Industrial Power Supply: High-voltage switching buck regulator (LM2576HVS) generating an isolated ~18.7V (Vopto) gate-driver rail, paired with a low-dropout linear regulator (MIC29302AWU) supplying a clean 5.0V (VCC) logic rail.
-• Control & Peripherals: Dual dsPIC30F4011 MCUs with dedicated ICSP programming headers, analog joystick inputs (Joy_UD, Joy_LR), I2C OLED display header, battery temperature sensing (BAT_HEAT), brake interrupt (BreakINT), and piezo horn driver.
+* **Dual 3-Phase Power Stages:** 12 N-channel power MOSFETs (IRFP3710, 100V / 57A; QL1–QL6 for Left Motor, QR1–QR6 for Right Motor) protected by a 30A main blade fuse (F30A).
+* **Galvanic Gate Isolation & Bootstrap Drive:** 15 high-speed gate-drive optocouplers (TLP-250) paired with fast Schottky bootstrap diodes (10MQ100N) to isolate the low-voltage logic domain from high-current inverter switching transients.
+* **Hall-Effect Current Sensing & Back-EMF Comparators:** Dual ACS712-30A (UCL, UCR) Hall-effect current sensors for real-time phase/bus over-current fault detection (LeftMotorOverCurrent / RightMotorOverCurrent), alongside dual LM339D (OPL, OPR) quad comparators for sensorless Back-EMF zero-crossing detection.
+* **Multi-Rail Industrial Power Supply:** High-voltage switching buck regulator (LM2576HVS) generating an isolated ~18.7V (Vopto) gate-driver rail, paired with a low-dropout linear regulator (MIC29302AWU) supplying a clean 5.0V (VCC) logic rail.
+* **Control & Peripherals:** Dual dsPIC30F4011 MCUs with dedicated ICSP programming headers, analog joystick inputs (Joy_UD, Joy_LR), I2C OLED display header, battery temperature sensing (BAT_HEAT), brake interrupt (BreakINT), and piezo horn driver.
 
 | Integrated PCB (Top View — Power MOSFETs & Optocouplers) | Integrated PCB (Bottom View — Dual MCUs & Peripherals) | Integrated Altium Designer files (Schematic - PCB) |
 | :---: | :---: | :---: |
-| ![Integrated PCB Top](https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version2_2021/Hardware/Wheelchair-top.png) | ![Integrated PCB Bottom](https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version2_2021/Hardware/Wheelchair-Bottom.png) | ![Integrated Altium Designer files](https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version2_2021/Hardware/Driver.pdf)
+| ![Integrated PCB Top](https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version2_2021/Hardware/Wheelchair-top.png) | ![Integrated PCB Bottom](https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version2_2021/Hardware/Wheelchair-Bottom.png) | [Integrated Altium Designer files](https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version2_2021/Hardware/Driver.pdf)
 
 ---
 
