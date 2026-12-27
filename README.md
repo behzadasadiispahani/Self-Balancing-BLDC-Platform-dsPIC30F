@@ -84,9 +84,6 @@ To maintain complete technical transparency, it is important to clarify the boun
 • Key Engineering Takeaways: This project provided critical hands-on experience in 3-phase MOSFET inverter design, optocoupler gate isolation, hardware dead-time management, high-torque mechanical anti-rotation fixturing, oscilloscope-based power debugging, and functional safety risk assessment.
 
 
-
-### ۳. متن آماده برای رزومه (CV) و لینکدین (واقع‌بینانه، دقیق و حرفه‌ای)
-
 > **Two-Wheeled Self-Balancing BLDC Hub Motor R&D Platform (dsPIC30F4011)** | *2014 – 2022*
 > * Designed and built two hardware iterations of a dual-350W BLDC motor control platform: an initial distributed 3-board system (**dsPIC30F4011** + **ADXL203** accelerometer) mounted on a machined PTFE chassis with welded steel Double-D torque-arm fixtures, and a consolidated 12-MOSFET dual-inverter PCB with optocoupler gate isolation (`OC1–OC15`).
 > * Developed bare-metal C firmware utilizing the dsPIC30F **MCPWM** peripheral (`10 kHz` complementary PWM with hardware dead-time and `OVDCON` switching), supporting 6-step Hall-sensored commutation, sensorless Back-EMF majority filtering, and a framed dual-UART command protocol (`0xDA` sync).
