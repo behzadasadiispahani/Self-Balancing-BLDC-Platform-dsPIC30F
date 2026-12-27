@@ -15,11 +15,9 @@ The project evolved across two distinct hardware iterations:
 2. **Iteration 2 (2021–2022):** A consolidated **single-board Dual-Inverter PCB** integrating both 3-phase MOSFET bridges, optocoupler gate isolation, dual MCUs, and peripheral interfaces onto an aluminum scooter chassis.
 
 ```text
-                               ``` ┌──(UART1 / 0xDA Protocol)──► [Left 350W BLDC Driver (dsPIC30F4011)]  ──► [Left Hub Motor]```
-```
-[Accelerometer] -> (ADC) -> [Master MCU] -> (UART1/2) -> [Left/Right Drivers] -> [Hub Motors]
-```
-                               ``` └──(UART2 / 0xDA Protocol)──► [Right 350W BLDC Driver (dsPIC30F4011)] ──► [Right Hub Motor]```
+                                ┌──(UART1 / 0xDA Protocol)──► [Left 350W BLDC Driver (dsPIC30F4011)]  ──► [Left Hub Motor]
+[ADXL203 Accelerometer] ──(ADC)─┤ Central Master MCU (MM)
+                                └──(UART2 / 0xDA Protocol)──► [Right 350W BLDC Driver (dsPIC30F4011)] ──► [Right Hub Motor]
 ```
 
 🔧 1. Mechanical Design & Hub-Motor Retention Fixtures
