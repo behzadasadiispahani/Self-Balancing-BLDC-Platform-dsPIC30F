@@ -79,9 +79,13 @@ To safely evaluate motor startup, commutation waveforms, and dynamic wheel rotat
 1. **Oscilloscope & Power-Stage Verification:** Driven from a bench DC power supply at `27.4V DC` (`~3.85A` no-load) while capturing 6-step trapezoidal phase waveforms and PWM switching edges on a **UNI-T UTD2102CEX** digital storage oscilloscope.
 2. **Roller Dynamometer Simulation Rig:** Mounted the dual-wheel scooter assembly onto a custom free-spinning dual-roller test bench (`25.9V – 26.9V DC`, `3.5A – 3.9A`), allowing the wheels to accelerate under simulated road-contact friction while remaining stationary.
 
-| Oscilloscope & Power-Stage Test (`27.4V DC`) | Roller Dynamometer Simulation Rig (`26.8V DC`) |
-| :---: | :---: |
-| ![oscilloscope_commutation](https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version2_2021/Media/VID-20210705-WA0013.mp4) | ![roller_rig_test](https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version2_2021/Media/VID-20210704-WA0004.mp4) |
+### Oscilloscope & Power-Stage Test (`27.4V DC`)
+
+https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version2_2021/Media/VID-20210705-WA0013.mp4
+
+### Roller Dynamometer Simulation Rig (`26.8V DC`)
+
+https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version2_2021/Media/VID-20210704-WA0004.mp4
 
 ---
 
