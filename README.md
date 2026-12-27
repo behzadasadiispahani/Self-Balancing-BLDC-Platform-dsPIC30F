@@ -51,7 +51,7 @@ A redesigned, consolidated PCB integrating the entire system onto a single board
 * **Multi-Rail Industrial Power Supply:** High-voltage switching buck regulator (LM2576HVS) generating an isolated ~18.7V (Vopto) gate-driver rail, paired with a low-dropout linear regulator (MIC29302AWU) supplying a clean 5.0V (VCC) logic rail.
 * **Control & Peripherals:** Dual dsPIC30F4011 MCUs with dedicated ICSP programming headers, analog joystick inputs (Joy_UD, Joy_LR), I2C OLED display header, battery temperature sensing (BAT_HEAT), brake interrupt (BreakINT), and piezo horn driver.
 
-| Integrated PCB (Top View — Power MOSFETs & Optocouplers) | Integrated PCB (Bottom View — Dual MCUs & Peripherals) | Integrated Altium Designer files (Schematic - PCB) |
+| Integrated PCB (Top View — Power MOSFETs & Optocouplers) | Integrated PCB (Bottom View — Dual MCUs & Peripherals) |
 | :---: | :---: |
 | ![Integrated PCB Top](https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version2_2021/Hardware/Wheelchair-top.png) | ![Integrated PCB Bottom](https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version2_2021/Hardware/Wheelchair-Bottom.png) |
 
