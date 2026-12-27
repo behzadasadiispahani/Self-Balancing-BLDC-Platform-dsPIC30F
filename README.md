@@ -32,7 +32,7 @@ High-torque BLDC hub motors generate significant reaction torque at the axle, re
 
 | Steel Double-D Torque Plates | PTFE Vertical Pillar Mount | Assembled PTFE Base Frame | BLDC Hub Wheel Clamped in Rig |
 | :---: | :---: | :---: | :---: |
-| ![Steel Double-D Torque Plates](https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version1_2014/Hardware/torque_arm_mount.JPG) | ![PTFE Vertical Pillar Mount](Version1_2014/Hardware/ptfe_vertical_mount.jpg) | ![Assembled PTFE Base Frame](Version1_2014/Hardware/ptfe_chassis.jpg) | ![BLDC Hub Wheel Clamped in Rig](Version1_2014/Hardware/rig_motor_mounted.jpg) |
+| ![Steel Double-D Torque Plates](https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version1_2014/Hardware/torque_arm_mount.JPG) | ![PTFE Vertical Pillar Mount](https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version1_2014/Hardware/ptfe_vertical_mount.JPG) | ![Assembled PTFE Base Frame](https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version1_2014/Hardware/ptfe_chassis.JPG) | ![BLDC Hub Wheel Clamped in Rig](https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version1_2014/Hardware/rig_motor_mounted.JPG) |
 ---
 
 ## 🛠 2. Electronic Hardware Architecture
@@ -50,7 +50,7 @@ A redesigned, consolidated PCB integrating the entire system onto a single board
 
 | Integrated PCB (Top View — Power MOSFETs & Optocouplers) | Integrated PCB (Bottom View — Dual MCUs & Peripherals) |
 | :---: | :---: |
-| ![Integrated PCB Top]([Version2_2021/Hardware/Integrated_PCB_Top.png](https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version2_2021/Hardware/Wheelchair-top.png)) | ![Integrated PCB Bottom](https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version2_2021/Hardware/Wheelchair-Bottom.png) |
+| ![Integrated PCB Top](https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version2_2021/Hardware/Wheelchair-top.png) | ![Integrated PCB Bottom](https://github.com/behzadasadiispahani/Self-Balancing-BLDC-Platform-dsPIC30F/blob/main/Version2_2021/Hardware/Wheelchair-Bottom.png) |
 
 ---
 
